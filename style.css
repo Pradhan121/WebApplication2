@@ -1,3 +1,13 @@
+html {
+  scroll-padding-top: 120px; 
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
 .hero-sec{
     --accent-color: #5d57f4;
     background-color: color-mix(in srgb, var(--accent-color), transparent 95%);
